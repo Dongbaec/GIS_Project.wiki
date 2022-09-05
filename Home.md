@@ -13,11 +13,11 @@
 [CASA0005 Geographic Information Systems and Science](https://andrewmaclachlan.github.io/CASA0005repo/index.html)
 
 ## 과제
-[[1주차: 임시 프로젝트]]
-### 주차: 제목
-#### 개요
-#### 내용
-#### 참고자료
+### [[1주차: 임시 프로젝트]]
+#### 요약
+
+### [[2주차: 임시 프로젝트]]
+#### 요약
 
 ---
 ## 학습 자료
