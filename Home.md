@@ -13,10 +13,10 @@
 [CASA0005 Geographic Information Systems and Science](https://andrewmaclachlan.github.io/CASA0005repo/index.html)
 
 ## 과제
-### [[1주차: 임시 프로젝트]]
+### [[1주차: github wiki 만들기]]
 #### 요약
 
-### [[2주차: 임시 프로젝트]]
+### [[2주차: QGIS csv + GI]]
 #### 요약
 
 ---
