@@ -14,6 +14,10 @@
 
 상호체크: 9월 7일 오후 4시30분까지 ( 수업친구 한명 숙제 했는지 체크하는것) 
 
+## 결과
+<img width="1440" alt="스크린샷 2022-09-08 오후 7 44 41" src="https://user-images.githubusercontent.com/95234243/189110722-60771466-5ae0-4ded-8533-57711520660f.png">
+
+
 ## 해결과정
 ### 1. London Borough 자료, fly-tipping 자료 다운로드
 <img width="1204" alt="자료 다운로드_1" src="https://user-images.githubusercontent.com/95234243/189619339-a0f4427d-3269-402e-8939-4891d148b00a.png">
@@ -46,8 +50,6 @@
 <img width="1440" alt="QGIS_10" src="https://user-images.githubusercontent.com/95234243/189620828-25f8399b-2a03-4d02-83e5-39f5a07a6b79.png">
 
 
-## 결과
-<img width="1440" alt="스크린샷 2022-09-08 오후 7 44 41" src="https://user-images.githubusercontent.com/95234243/189110722-60771466-5ae0-4ded-8533-57711520660f.png">
 
 - 완료일: 22-09-08
 - 총 과제 소요 시간: 2시간
