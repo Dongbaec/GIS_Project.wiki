@@ -30,6 +30,7 @@
 <img width="1440" alt="피봇_3" src="https://user-images.githubusercontent.com/95234243/189619449-15fc5029-0dbd-4e0c-a34b-5706b764fc3a.png">
 <img width="298" alt="피봇_4" src="https://user-images.githubusercontent.com/95234243/189619453-15f39167-988b-4ac0-a3ec-914fc2fb1d9a.png">
 <img width="354" alt="피봇_5" src="https://user-images.githubusercontent.com/95234243/189619458-d1dd3236-3058-4258-808e-bce46fb987d9.png">
+<br>
 <img width="184" alt="피봇_6" src="https://user-images.githubusercontent.com/95234243/189619460-b5f3c5c2-f837-4b7b-97ba-fbbd9be83fd7.png">
 <img width="310" alt="피봇_7" src="https://user-images.githubusercontent.com/95234243/189619466-2b914af3-f0b7-41b0-802e-0df6555c3aa3.png">
 <img width="340" alt="피봇_8" src="https://user-images.githubusercontent.com/95234243/189619470-e5527bd5-1cbd-4e3d-9f05-599f1efbae3e.png">
