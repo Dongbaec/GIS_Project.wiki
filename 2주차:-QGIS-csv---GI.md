@@ -39,6 +39,7 @@
 ### 3. QGIS에서 London Borough, fiy-tipping 자료 결합
 <img width="178" alt="QGIS_1" src="https://user-images.githubusercontent.com/95234243/189620745-33293cd4-f8b8-4560-a3f5-cee120d9b96b.png">
 <img width="1000" alt="QGIS_2" src="https://user-images.githubusercontent.com/95234243/189620761-3d4a15da-506c-4d2b-a631-b71d163df625.png">
+EUC_KR로 인코딩 하면 한글이 안깨집니다.
 <img width="840" alt="QGIS_3" src="https://user-images.githubusercontent.com/95234243/189620773-310db5e7-d589-412b-a74f-240130a03769.png">
 <img width="806" alt="QGIS_4" src="https://user-images.githubusercontent.com/95234243/189620778-b1f8dfab-671a-4c16-bf57-4eef0da72946.png">
 <img width="1440" alt="QGIS_5" src="https://user-images.githubusercontent.com/95234243/189620788-20a0a857-697b-4dc8-9426-7abf90bf40a5.png">
