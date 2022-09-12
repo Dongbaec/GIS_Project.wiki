@@ -1,4 +1,4 @@
-# 2주차: QGIS csv+GI
+# 2주차: QGIS 과제
 
 ## 문제
 >"교재에 나와있는 London Borough 자료와 fly tipping에 대한 csv 파일 다운받아서, 
