@@ -2,10 +2,8 @@
 
 ## 문제
 >"교재에 나와있는 London Borough 자료와 fly tipping에 대한 csv 파일 다운받아서, 
-
-교재에 나와있는대로 pivot 기능으로 정리하고
-
-Join(결합) 기능이용하여 두 자료 합치기
+</br>교재에 나와있는대로 pivot 기능으로 정리하고
+</br>Join(결합) 기능이용하여 두 자료 합치기
 
 [2주차 과제 링크](https://plato.pusan.ac.kr/mod/ubboard/article.php?id=1423970&bwid=1619180)
 
