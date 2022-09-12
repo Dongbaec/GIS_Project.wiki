@@ -7,7 +7,7 @@
 <br>마지막으로 쓰레기 투기 횟수를 borough 별로 색깔로 나타내면 완료!
 "
 
-[2주차 과제 링크](https://plato.pusan.ac.kr/mod/ubboard/article.php?id=1423970&bwid=1619180)
+![2주차 과제 링크](https://plato.pusan.ac.kr/mod/ubboard/article.php?id=1423970&bwid=1619180)
 
 ### 기간
 제출기한: 9월 7일 오후 3시30분까지
