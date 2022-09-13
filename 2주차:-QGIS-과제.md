@@ -43,14 +43,14 @@ EUC-KR로 인코딩 하면 한글이 안깨집니다.
 <img width="840" alt="QGIS_3" src="https://user-images.githubusercontent.com/95234243/189620773-310db5e7-d589-412b-a74f-240130a03769.png">
 <img width="806" alt="QGIS_4" src="https://user-images.githubusercontent.com/95234243/189620778-b1f8dfab-671a-4c16-bf57-4eef0da72946.png">
 <img width="1440" alt="QGIS_5" src="https://user-images.githubusercontent.com/95234243/189620788-20a0a857-697b-4dc8-9426-7abf90bf40a5.png">
-### 4. GeoPackage 만들기
+
 
 ### 5. 쓰레기 투기 횟수 Borough 별로 색 나타내기
-<img width="1440" alt="QGIS_6" src="https://user-images.githubusercontent.com/95234243/189620807-8a8a1b06-92c8-4142-9140-4cbdaa602dd4.png">
-<img width="1440" alt="QGIS_7" src="https://user-images.githubusercontent.com/95234243/189620811-5823b634-5a56-460a-bb0b-7f6d80c16279.png">
-<img width="1440" alt="QGIS_8" src="https://user-images.githubusercontent.com/95234243/189620816-5bfb4f6c-3ae9-4cf2-bfd1-4d1c166a8cd3.png">
-<img width="1440" alt="QGIS_9" src="https://user-images.githubusercontent.com/95234243/189620818-2bd2087b-68da-4255-827a-c8b55ba06b38.png">
-<img width="1440" alt="QGIS_10" src="https://user-images.githubusercontent.com/95234243/189620828-25f8399b-2a03-4d02-83e5-39f5a07a6b79.png">
+<img width="1440" alt="geo_1" src="https://user-images.githubusercontent.com/95234243/189848600-94e383d0-e89b-47e3-91df-0a7f46582bb3.png">
+geopackage 생성후 불러오고, csv import하기
+
+<img width="1440" alt="geo_2" src="https://user-images.githubusercontent.com/95234243/189848732-ed75dcba-188e-4186-a40d-24ded5d654a4.png">
+<img width="1440" alt="geo_3" src="https://user-images.githubusercontent.com/95234243/189848773-b9920ce3-92e2-4744-9ae3-1ffda7ca94a3.png">
 
 
 
