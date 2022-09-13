@@ -15,7 +15,7 @@
 상호체크: 9월 14일 오후 4시30분까지 ( 수업친구 한명 숙제 했는지 체크하는것) 
 
 ## 결과
-<img width="1440" alt="스크린샷 2022-09-08 오후 7 44 41" src="https://user-images.githubusercontent.com/95234243/189110722-60771466-5ae0-4ded-8533-57711520660f.png">
+<img width="1440" alt="스크린샷 2022-09-13 오후 4 57 49" src="https://user-images.githubusercontent.com/95234243/189845959-9d6f4d53-bf0c-432f-8e65-919d6306a0b3.png">
 
 
 ## 해결과정
@@ -43,8 +43,9 @@ EUC-KR로 인코딩 하면 한글이 안깨집니다.
 <img width="840" alt="QGIS_3" src="https://user-images.githubusercontent.com/95234243/189620773-310db5e7-d589-412b-a74f-240130a03769.png">
 <img width="806" alt="QGIS_4" src="https://user-images.githubusercontent.com/95234243/189620778-b1f8dfab-671a-4c16-bf57-4eef0da72946.png">
 <img width="1440" alt="QGIS_5" src="https://user-images.githubusercontent.com/95234243/189620788-20a0a857-697b-4dc8-9426-7abf90bf40a5.png">
+### 4. GeoPackage 만들기
 
-### 4. 쓰레기 투기 횟수 Borough 별로 색 나타내기
+### 5. 쓰레기 투기 횟수 Borough 별로 색 나타내기
 <img width="1440" alt="QGIS_6" src="https://user-images.githubusercontent.com/95234243/189620807-8a8a1b06-92c8-4142-9140-4cbdaa602dd4.png">
 <img width="1440" alt="QGIS_7" src="https://user-images.githubusercontent.com/95234243/189620811-5823b634-5a56-460a-bb0b-7f6d80c16279.png">
 <img width="1440" alt="QGIS_8" src="https://user-images.githubusercontent.com/95234243/189620816-5bfb4f6c-3ae9-4cf2-bfd1-4d1c166a8cd3.png">
