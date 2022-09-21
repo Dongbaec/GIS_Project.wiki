@@ -1,3 +1,10 @@
+<head>
+<style>
+h1 {
+font-weight: 500;
+}
+</style>
+</head>
 # GIS_Project
 ## Welcome to the GIS_Project wiki!
 <img width="1239" alt="스크린샷 2022-09-05 오후 8 19 41" src="https://user-images.githubusercontent.com/95234243/188437303-98b3ebbf-8c30-41b7-b0ce-dfcf40f71132.png">
