@@ -31,4 +31,4 @@ R 언어를 활용하여 런던 행정구역 지도와 쓰레기 투기 정보�
 
 ---
 ## 학습 참고 자료
-[QGIS 사용자 지침서](https://docs.qgis.org/3.10/ko/docs/user_manual/preamble/preamble.html)
+[QGIS 사용자 지침서](https://docs.qgis.org/3.22/ko/docs/user_manual/preamble/preamble.html)<br>
