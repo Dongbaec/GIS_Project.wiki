@@ -8,6 +8,8 @@
 
 ## 결과
 
+![week8_result](https://user-images.githubusercontent.com/95234243/198289779-73529e84-f91b-4abd-989e-2bbe5bcc3411.png)
+
 ## 해결방법
 ### 사진
 <details>
