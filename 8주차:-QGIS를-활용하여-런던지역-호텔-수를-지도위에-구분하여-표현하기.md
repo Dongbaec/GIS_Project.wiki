@@ -46,5 +46,5 @@ ESPG-4326이므로 좌표계를 변환해준다.
 
 ## 참고자료
 [QGIS 기초 사용 방법](https://m.blog.naver.com/flyproject/221943073010)<br>
-[QGIS 사용자 지침서](https://docs.qgis.org/3.10/ko/docs/user_manual/preamble/preamble.html)<br>
+[QGIS 사용자 지침서](https://docs.qgis.org/3.22/ko/docs/user_manual/working_with_vector/vector_properties.html#symbology-properties)<br>
 [좌표계 재투영 설명](https://wikidocs.net/163656)
