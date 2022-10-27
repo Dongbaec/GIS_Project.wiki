@@ -10,6 +10,12 @@
 
 ## 해결방법
 ### 사진
+<details>
+<summary>접기/펼치기</summary>
+<div markdown="1">
+**자료 다운로드**
+</div>
+</details>
 
 ## 참고자료
 [QGIS 기초 사용 방법](https://m.blog.naver.com/flyproject/221943073010)
