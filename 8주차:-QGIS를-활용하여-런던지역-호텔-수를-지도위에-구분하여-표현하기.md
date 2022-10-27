@@ -41,11 +41,17 @@ London_Borough와 osm_pois 자료를 불러오고 해당 자료의 좌표계를 
 #### Airbnb 좌표계 변환
 ESPG-4326이므로 좌표계를 변환해준다.
 
+#### 등급으로 구분하기
 
+#### 같은 레이어 스타일 사용
+
+#### 인쇄 조판기
+[인쇄 조판기 지침서](https://docs.qgis.org/3.22/ko/docs/user_manual/print_composer/overview_composer.html)
 </div>
 </details>
 
 ## 참고자료
 [QGIS 기초 사용 방법](https://m.blog.naver.com/flyproject/221943073010)<br>
 [QGIS 사용자 지침서](https://docs.qgis.org/3.22/ko/docs/user_manual/preamble/preamble.html)<br>
-[좌표계 재투영 설명](https://wikidocs.net/163656)
+[좌표계 재투영 설명](https://wikidocs.net/163656)<br>
+[인쇄 조판기 지침서](https://docs.qgis.org/3.22/ko/docs/user_manual/print_composer/overview_composer.html)<br>
