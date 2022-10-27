@@ -31,6 +31,8 @@ London_Borough와 osm_pois 자료를 불러오고 해당 자료의 좌표계를 
 상단 바에서 "`데이터베이스`" > "`DB관리자`"에서 추출된 파일을 선택하고 "`테이블`"에 들어가면 값이 제대로 추출되었는지 한 번 더 확인 할 수 있다.<br>
 "`DB관리자`"에서 데이터베이스에 포함되어 있는 파일을 제거 할 수도 있다.
 
+
+
 **위치로 추출**
 
 
@@ -47,9 +49,23 @@ ESPG-4326이므로 좌표계를 변환해준다.
 
 #### 인쇄 조판기
 [인쇄 조판기 지침서](https://docs.qgis.org/3.22/ko/docs/user_manual/print_composer/overview_composer.html)
+인쇄 조판기는 QGIS 메인 화면에 있는 지도를 옮겨서 만든다.
 
 #### UK 지도 
 UK 지도는 [GADM United Kingdom](https://gadm.org/download_country.html)에서 `.shp` 파일을 다운로드 할 수 있다.
+
+좌표계를 ESPG 27700으로 변경해준다.
+
+이후 `world_cites.shp`파일도 불러오고, 좌표계를 ESPG 27700으로 변경해준다. 
+
+그리고 특성으로 추출로 영국의 도시이름만 추출한다.
+
+이후 영국 폴리곤과 영국 도시 포인터를 겹쳐서 보이게 한다.
+
+이후 포인터에 각 포인터에 라벨을 설정해준다.
+
+
+
 </div>
 </details>
 
