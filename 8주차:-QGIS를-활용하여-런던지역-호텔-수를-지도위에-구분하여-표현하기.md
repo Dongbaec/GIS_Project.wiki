@@ -110,9 +110,12 @@ UK 지도는 [GADM United Kingdom](https://gadm.org/download_country.html)에서
 
 이후 영국 폴리곤과 영국 도시 포인터를 겹쳐서 보이게 한다.
 
-이후 포인터에 각 포인터에 라벨을 설정해준다.
+<img width="1440" alt="city name label" src="https://user-images.githubusercontent.com/95234243/198568330-02ac89ec-36ac-46b7-8119-844060f30bf0.png"><br>
+▲ 이후 포인터에 각 포인터에 라벨을 설정해준다.<br>
+[label 사용 지침서](https://docs.qgis.org/3.22/ko/docs/training_manual/vector_classification/label_tool.html?highlight=label)<br>
 
-
+<img width="1440" alt="결과사진" src="https://user-images.githubusercontent.com/95234243/198567968-3e17d7e0-4143-437c-b856-aca0e6c88e1f.png"><br>
+▲ 마지막으로 인쇄 조판기에 런던 지도를 올려주고 마무리한다.
 
 </div>
 </details>
@@ -122,3 +125,4 @@ UK 지도는 [GADM United Kingdom](https://gadm.org/download_country.html)에서
 [QGIS 사용자 지침서](https://docs.qgis.org/3.22/ko/docs/user_manual/preamble/preamble.html)<br>
 [좌표계 재투영 설명](https://wikidocs.net/163656)<br>
 [인쇄 조판기 지침서](https://docs.qgis.org/3.22/ko/docs/user_manual/print_composer/overview_composer.html)<br>
+[label 사용 지침서](https://docs.qgis.org/3.22/ko/docs/training_manual/vector_classification/label_tool.html?highlight=label)<br>
