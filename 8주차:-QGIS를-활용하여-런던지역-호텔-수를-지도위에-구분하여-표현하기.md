@@ -19,13 +19,23 @@
 #### 자료 다운로드
 London_Borough 자료는 이전에 사용했던 것을 그대로 사용합니다. `.shp` 파일을 이동시킬땐 같은 이름을 가진 다른 파일들도 함께 이동시켜줘야합니다.
 
+<img width="589" alt="1  OSM 다운로드" src="https://user-images.githubusercontent.com/95234243/198539226-a6db68d5-8815-4a29-a92f-c9d6bc05e193.png"><br>
 OSM(Open Street Map)
 
+<img width="1033" alt="1  airbnb 다운로드" src="https://user-images.githubusercontent.com/95234243/198539316-a2b7f57e-39c5-4ff9-b9a0-a87c87b655ec.png"><br>
 Airbnb
+
+<img width="386" alt="1  worldcities_shapefile" src="https://user-images.githubusercontent.com/95234243/198539516-94337fb8-0765-4661-bf4f-05627336479a.png"><br>
+World cities 쉐이프 파일
+
+#### 프로젝트 생성
+- 프로젝트를 다른이름으로 저장하면 `.qgz` 확장자로 저장됩니다.
+- geopackage를 생성하면 `.gpkg` 생성자로 생성됩니다.
 
 #### OSM 좌표계 변환
 London_Borough와 osm_pois 자료를 불러오고 해당 자료의 좌표계를 변환시켜주면 파일이 안보이게 됩니다. <br>
 반드시 *_`레이어 재투영`_*을 해야합니다. [좌표계 재투영 설명](https://wikidocs.net/163656) 참고
+
 
 #### OSM 특성값 추출
 **특성으로 추출**
