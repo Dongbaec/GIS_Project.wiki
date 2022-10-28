@@ -16,25 +16,41 @@
 <summary>접기/펼치기</summary>
 <div markdown="1">
 
+#### 모르는 것은 어떻게 하는가?
+
 #### 자료 다운로드
 London_Borough 자료는 이전에 사용했던 것을 그대로 사용합니다. `.shp` 파일을 이동시킬땐 같은 이름을 가진 다른 파일들도 함께 이동시켜줘야합니다.
 
+
 <img width="589" alt="1  OSM 다운로드" src="https://user-images.githubusercontent.com/95234243/198539226-a6db68d5-8815-4a29-a92f-c9d6bc05e193.png"><br>
-OSM(Open Street Map)
+▲ OSM(Open Street Map)
+
 
 <img width="1033" alt="1  airbnb 다운로드" src="https://user-images.githubusercontent.com/95234243/198539316-a2b7f57e-39c5-4ff9-b9a0-a87c87b655ec.png"><br>
-Airbnb
+▲ Airbnb<br>
+airbnb `listing.csv`파일은 꼭 "**london**" 파일인지 확인하고 다운로드 받아야한다.
+
 
 <img width="386" alt="1  worldcities_shapefile" src="https://user-images.githubusercontent.com/95234243/198539516-94337fb8-0765-4661-bf4f-05627336479a.png"><br>
-World cities 쉐이프 파일
+▲ World cities 쉐이프 파일
+
+
+<img width="618" alt="1  GADM 다운로드" src="https://user-images.githubusercontent.com/95234243/198541975-d5a37794-7330-42af-acfe-6e50aaa9df89.png">
+▲ GADM 영국 쉐이프파일<br>
+[GADM United Kingdom](https://gadm.org/download_country.html) 여기서 다운로드 할 수 있다.
 
 #### 프로젝트 생성
-- 프로젝트를 다른이름으로 저장하면 `.qgz` 확장자로 저장됩니다.
-- geopackage를 생성하면 `.gpkg` 생성자로 생성됩니다.
+- 프로젝트를 다른이름으로 저장하면 `.qgz` 확장자로 저장된다.
+- geopackage를 생성하면 `.gpkg` 생성자로 생성된다.
+- 프로젝트의 좌표계도 ESPG 27700으로 변경해준다.
+
+####
 
 #### OSM 좌표계 변환
-London_Borough와 osm_pois 자료를 불러오고 해당 자료의 좌표계를 변환시켜주면 파일이 안보이게 됩니다. <br>
-반드시 *_`레이어 재투영`_*을 해야합니다. [좌표계 재투영 설명](https://wikidocs.net/163656) 참고
+London_Borough와 osm_pois 자료를 불러오고 해당 자료의 좌표계를 변환시켜주면 파일이 안보이게 된다. <br>
+반드시 *_`레이어 재투영`_*을 해야한다. [좌표계 재투영 설명](https://wikidocs.net/163656) 참고
+<img width="1440" alt="레어어 재투영_2" src="https://user-images.githubusercontent.com/95234243/198542690-a8d69855-c874-44f4-9be9-3c3f817fed43.png">
+<img width="1440" alt="레이어 재투영_1" src="https://user-images.githubusercontent.com/95234243/198542743-d9b8a671-a7a8-498f-a91b-e64ea44a1be0.png">
 
 
 #### OSM 특성값 추출
@@ -64,7 +80,7 @@ ESPG-4326이므로 좌표계를 변환해준다.
 인쇄 조판기는 QGIS 메인 화면에 있는 지도를 옮겨서 만든다.
 
 #### UK 지도 
-UK 지도는 [GADM United Kingdom](https://gadm.org/download_country.html)에서 `.shp` 파일을 다운로드 할 수 있다.
+UK 지도는 [GADM United Kingdom](https://gadm.org/download_country.html)에서 `.shp` 파일을 다운로드 할 수 있다.(앞에서 설명함)
 
 좌표계를 ESPG 27700으로 변경해준다.
 
