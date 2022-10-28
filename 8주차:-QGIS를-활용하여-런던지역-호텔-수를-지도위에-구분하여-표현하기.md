@@ -91,6 +91,10 @@ ESPG-4326이므로 좌표계를 변환해준다.
 #### 등급으로 구분하기
 
 #### 같은 레이어 스타일 사용
+<img width="1440" alt="스타일 저장" src="https://user-images.githubusercontent.com/95234243/198569204-84e190dd-c371-4523-801f-9c903b537ceb.png"><br>
+<img width="1440" alt="스타일 불러오기" src="https://user-images.githubusercontent.com/95234243/198569222-6725cbb5-847a-428b-9888-8e536602a9af.png">
+▲ 스타일을 저장하고 불러오면 분류값도 동일하게 지정된다.
+
 
 #### 인쇄 조판기
 <img width="1440" alt="인쇄 조판기_1" src="https://user-images.githubusercontent.com/95234243/198567395-0e968535-884b-41ab-b607-39c7fec0c62b.png"><br>
